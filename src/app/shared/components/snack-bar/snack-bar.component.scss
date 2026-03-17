@@ -1,0 +1,80 @@
+
+
+
+
+
+
+
+.snackbar-box {
+  display: flex;
+  align-items: center;
+ 
+  gap: 14px;
+  padding: 14px 18px;
+  min-width: 320px;
+  border-radius: 16px;
+
+  /* 🎨 Single Modern Background */
+  background: linear-gradient(135deg, #1e1e2f, #2a2a3d);
+
+  color: #fff;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+  animation: slideFade 0.3s ease forwards;
+}
+
+/* Animation */
+@keyframes slideFade {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.mat-snack-bar-container {
+    border-radius: 4px;
+    box-sizing: border-box;
+    display: block;
+    margin: 24px;
+    max-width: 33vw;
+    min-width: 344px;
+    padding: 14px 16px;
+    min-height: 48px;
+    transform-origin: center;
+    background-color: transparent;
+    box-shadow: none;
+    
+}
+
+
+// ----------------------------------------------------------------
+
+
+
+// .snackbar-box {
+//   display: flex;
+//   align-items: center;
+//   gap: 10px;
+//   font-weight: 500;
+// }
+// .snackbar-success {
+//   background: #071408;
+//   // background: #2e7d32;
+//   color: #fff;
+  
+// }
+
+// .snackbar-error {
+//   background: #d32f2f;
+//   color: #fff;
+// }
+
+// .snackbar-warning {
+//   background: #ed6c02;
+//   color: #fff;
+// }
+

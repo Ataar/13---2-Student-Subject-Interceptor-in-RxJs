@@ -1,0 +1,37 @@
+<div class="table-responsive">
+  <table class="table table-bordered text-center" *ngIf="stdInfo.length>0; else noMsg">
+    <thead>
+      <tr>
+        <th>Sr No</th>
+        <th>Full Name</th>
+        <th>Email</th>
+        <th>Contact</th>
+        <th>Edit</th>
+        <th>Remove</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let std of stdInfo; let i = index">
+
+        <td>{{ i + 1 }}</td>
+        <td>{{ std.fname }} {{ std.lname }}</td>
+        <td>{{ std.email }}</td>
+        <td>{{ std.contact }}</td>
+        <td><button (click)="onEdit(std)" mat-mini-fab color="primary">
+          <mat-icon>edit</mat-icon>
+        </button></td>
+
+        <td><button (click)="onRemove(std.stdId)" mat-mini-fab color="warn">
+          <mat-icon>delete</mat-icon>
+        </button></td>
+
+      </tr>
+    </tbody>
+  </table>
+
+
+    <ng-template #noMsg>
+    <p class="alert alert-info text-center">No Data Found !</p>
+    </ng-template>
+</div>

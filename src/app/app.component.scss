@@ -1,0 +1,45 @@
+// ::ng-deep .ag-theme-alpine
+// {
+//     width: 100%;
+//     height:177px;
+    
+
+// }
+
+// ::ng-deep span.ag-header-cell-text {
+//     color: white;
+//     font-weight: 500;
+// }
+
+// ::ng-deep .ag-theme-alpine .ag-header {
+// //   background: linear-gradient(90deg, yellow, blue);
+//   background: linear-gradient(90deg, rgb(49, 49, 1), rgb(206, 16, 73));
+
+// }
+// /* TABLE DATA (td) */
+// ::ng-deep .ag-theme-alpine .ag-cell {
+//   background-color: gray;
+//   color: rgb(255, 246, 246);
+//   font-weight: bold;
+// }
+
+// /* ROW BORDER (optional professional look) */
+// ::ng-deep .ag-theme-alpine .ag-row {
+//   border-bottom: 1px solid #ddd;
+// }
+
+
+.spinner
+{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(225, 225,225 , 0.7);
+}
+
+
